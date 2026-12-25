@@ -1,0 +1,14 @@
+C:\Users\DELL\source\repos\Assignment07\Assignment07\bin\Debug\netcoreapp3.1\Assignment07.exe
+C:\Users\DELL\source\repos\Assignment07\Assignment07\bin\Debug\netcoreapp3.1\Assignment07.deps.json
+C:\Users\DELL\source\repos\Assignment07\Assignment07\bin\Debug\netcoreapp3.1\Assignment07.runtimeconfig.json
+C:\Users\DELL\source\repos\Assignment07\Assignment07\bin\Debug\netcoreapp3.1\Assignment07.runtimeconfig.dev.json
+C:\Users\DELL\source\repos\Assignment07\Assignment07\bin\Debug\netcoreapp3.1\Assignment07.dll
+C:\Users\DELL\source\repos\Assignment07\Assignment07\bin\Debug\netcoreapp3.1\Assignment07.pdb
+C:\Users\DELL\source\repos\Assignment07\Assignment07\obj\Debug\netcoreapp3.1\Assignment07.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\Assignment07\Assignment07\obj\Debug\netcoreapp3.1\Assignment07.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\Assignment07\Assignment07\obj\Debug\netcoreapp3.1\Assignment07.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\Assignment07\Assignment07\obj\Debug\netcoreapp3.1\Assignment07.AssemblyInfo.cs
+C:\Users\DELL\source\repos\Assignment07\Assignment07\obj\Debug\netcoreapp3.1\Assignment07.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\Assignment07\Assignment07\obj\Debug\netcoreapp3.1\Assignment07.dll
+C:\Users\DELL\source\repos\Assignment07\Assignment07\obj\Debug\netcoreapp3.1\Assignment07.pdb
+C:\Users\DELL\source\repos\Assignment07\Assignment07\obj\Debug\netcoreapp3.1\Assignment07.genruntimeconfig.cache
